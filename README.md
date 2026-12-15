@@ -1,11 +1,11 @@
 <h1 align="center">Saurav Kumar</h1>
 
 <h3 align="center">
-AI/ML Enthusiast • Data Analytics Enthusiast • Aspiring Software Engineer
+AI/ML Enthusiast • Data Science • Data Analytics
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence;Machine+Learning;Data+Analytics;Data+Science;Software+Development;Data+Structures+and+Algorithms" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence;Machine+Learning;Data+Analytics;Data+Science;Data+Visualization;Predictive+Analytics;Business+Intelligence" />
 </p>
 
 ---
@@ -13,14 +13,15 @@ AI/ML Enthusiast • Data Analytics Enthusiast • Aspiring Software Engineer
 ## About Me
 
 I am passionate about Artificial Intelligence, Machine Learning,
-Data Science, Data Analytics and Software Development.
+Data Science and Data Analytics.
 
-I enjoy solving real-world problems through technology, transforming
-raw data into meaningful insights, building intelligent systems,
-and continuously exploring new technologies.
+I enjoy transforming raw data into meaningful insights,
+exploring patterns, building intelligent models and solving
+real-world problems through data-driven approaches.
 
-My goal is to develop innovative, data-driven solutions that
-create meaningful real-world impact.
+My goal is to leverage data and artificial intelligence to
+develop innovative solutions, support informed decision-making
+and create meaningful real-world impact.
 
 ---
 
@@ -33,8 +34,10 @@ Building & Learning
 > Machine Learning
 > Data Science
 > Data Analytics & Visualization
-> Data Structures & Algorithms
-> Software Engineering
+> Exploratory Data Analysis
+> Predictive Analytics
+> Statistical Analysis
+> Business Intelligence
 > Database Management Systems
 ```
 
@@ -70,6 +73,7 @@ Building & Learning
 - Statistical Analysis
 - Data Visualization
 - Dashboard Development
+- Predictive Analytics
 - Business Insights
 
 ### Databases
@@ -78,7 +82,7 @@ Building & Learning
   <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-### Tools & Development Environment
+### Tools & Technologies
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
@@ -88,8 +92,9 @@ Building & Learning
 
 ## Featured Projects
 
-Explore my repositories to see my projects,
-technical skills and learning journey.
+Explore my repositories to discover my projects,
+technical skills and learning journey in Artificial Intelligence,
+Machine Learning, Data Science and Data Analytics.
 
 [View My Repositories](https://github.com/saurav994?tab=repositories)
 
@@ -99,11 +104,13 @@ technical skills and learning journey.
 
 - Artificial Intelligence
 - Machine Learning Algorithms
-- Data Analytics & Visualization
 - Data Science
-- Data Structures and Algorithms
-- Database Management Systems
-- Software Development
+- Data Analytics & Visualization
+- Feature Engineering
+- Statistical Analysis
+- Predictive Modeling
+- Business Intelligence
+- SQL & Database Management
 
 ---
 
@@ -133,5 +140,5 @@ technical skills and learning journey.
 <h3 align="center">Thanks for stopping by!</h3>
 
 <p align="center">
-  <i>Stay Curious. Keep Learning. Keep Building.</i>
+  <i>Turning Data into Insights and Insights into Impact.</i>
 </p>
