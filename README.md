@@ -9,7 +9,7 @@ AI/ML Enthusiast • Data Science • Data Analytics
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saurav994&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="./assets/profile-views.svg" width="180" alt="Profile Views" />
 </p>
 
 ---
