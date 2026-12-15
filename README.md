@@ -131,15 +131,7 @@ Machine Learning, Data Science and Data Analytics.
 
 ---
 
-## GitHub Activity Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saurav994&theme=github-dark&hide_border=true" alt="GitHub Activity Graph" />
-</p>
-
----
-
----
 ## Contribution Snake
 
 <p align="center">
