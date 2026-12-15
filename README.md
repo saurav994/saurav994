@@ -133,8 +133,18 @@ Machine Learning, Data Science and Data Analytics.
 
 ## GitHub Activity Graph
 
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=saurav994&theme=react-dark&hide_border=true&area=true)](https://github.com/saurav994)
+
+---
+
+## Contribution Snake
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saurav994&theme=github-compact&hide_border=true&area=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saurav994/saurav994/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saurav994/saurav994/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/saurav994/saurav994/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ---
@@ -157,16 +167,3 @@ Machine Learning, Data Science and Data Analytics.
 <p align="center">
   <i>Turning Data into Insights and Insights into Impact.</i>
 </p>
-
-## Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saurav994/saurav994/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saurav994/saurav994/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/saurav994/saurav994/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
