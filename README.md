@@ -8,6 +8,10 @@ AI/ML Enthusiast • Data Science • Data Analytics
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence;Machine+Learning;Data+Analytics;Data+Science;Data+Visualization;Predictive+Analytics;Business+Intelligence" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=saurav994&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
 ---
 
 ## About Me
@@ -127,9 +131,20 @@ Machine Learning, Data Science and Data Analytics.
 
 ---
 
+## GitHub Activity Graph
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saurav994&theme=github-compact&hide_border=true&area=true" />
+</p>
+
+---
+
 ## Let's Connect
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/saurav-kumar-913668432/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://github.com/saurav994">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
